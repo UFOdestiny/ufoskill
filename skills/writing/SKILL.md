@@ -54,7 +54,7 @@ description: Draft, restructure, polish, and compress English AI, ML, and NLP re
 | [语言](references/style/language.md) | 句子写法、主张措辞、去除 LLM 文风 |
 | [术语](references/style/terminology.md) | 术语、方法名、缩写、符号、定义先于使用 |
 | [数字](references/style/numbers.md) | 各位置的报数数量、报数写法、统计表述 |
-| [交叉引用](references/style/cross-references.md) | 图、表、章节、附录的引用写法与各章节限制 |
+| [交叉引用](references/style/cross-references.md) | 图、表、章节、附录的引用写法与各章节限制，标签与文件命名 |
 | [公式与理论](references/style/math.md) | 公式、定理与理论密度 |
 | [图](references/presentation/figures.md) | Teaser、Framework、结果图的内容、面板与图注 |
 | [绘图规格](references/presentation/figure-drawing.md) | 字体、线条、坐标、配色与箭头 |
@@ -65,7 +65,7 @@ description: Draft, restructure, polish, and compress English AI, ML, and NLP re
 
 - 每个任务必须先读 general。
 - **整节任务**（撰写、重写、润色或诊断整节）：读取该章节文件和 style 下全部文件。
-- **局部任务**（改写、润色或诊断部分段落）：读取所在章节文件、语言和术语；本次处理的内容含结果数字、图表／章节／附录的提及、公式或定理时，再分别读取数字、交叉引用、公式与理论。
+- **局部任务**（改写、润色或诊断部分段落）：读取所在章节文件、语言和术语；本次处理的内容含结果数字、图表／章节／附录的提及或标签、公式或定理时，再分别读取数字、交叉引用、公式与理论。
 - **全文任务**（整篇撰写、修改、压缩或诊断）：读取 general、稿件涉及的全部章节文件、style 下全部文件，以及图、表格、引用。
 - **presentation：** 撰写、修改或核对图表内容、图注或表注，或新增、修改、核验文献引用时，读取对应文件；正文只是提及图表时按交叉引用处理。只有生成或修改图像本身时才读绘图规格。
 - 读取被截断时必须补读缺失部分。

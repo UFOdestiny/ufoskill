@@ -25,6 +25,8 @@
 
 新稿默认顺序：**Abstract → Introduction → Problem Formulation → Method → Experiments → Related Work → Conclusion → Limitations（可选）→ Ethical Considerations（可选）→ Appendix**。参考文献按模板放置。Conclusion 是正文最后一节，可选章节放在其后。
 
+**标题：** 章节文件按职能命名，正文标题默认取近年 ACL 系列论文最常见的写法：Introduction、Preliminaries（承担 Problem Formulation）、Methodology、Experiments（首个小节 Experimental Setup）、Related Work、Conclusion、Limitations、Ethical Considerations。附录标题见[附录](sections/appendix.md)，标签见[交叉引用](style/cross-references.md)。
+
 下表是经验型方法论文的参考起始预算，按正文占用空间估算，含归属各节的图表，不含参考文献、附录及单独计页的可选章节。
 
 | 章节 | 参考占比 | 篇幅主要用于 |

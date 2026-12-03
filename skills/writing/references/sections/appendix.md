@@ -2,7 +2,7 @@
 
 **组织链：按正文建立导航 → 理论或算法细节 → 完整复现设置 → 补充结果与分析材料。**
 
-附录帮助读者追到需要的细节。按实际内容取舍，无相应内容就省略；长附录加简短目录。默认先放证明与算法，再放设置和结果。每节开头指出它补充正文哪一节、回答什么问题；标题直接说明内容，如 `Proof of Theorem ...`、`Implementation Details`、`Additional Results on ...`。
+附录帮助读者追到需要的细节。按实际内容取舍，无相应内容就省略；长附录加简短目录。默认先放证明与算法，再放设置和结果。每节开头指出它补充正文哪一节、回答什么问题；功能节默认用固定标题 `Proofs`、`Implementation Details`、`Experimental Details`、`Additional Results`、`Prompts`，各项补充结果作为 `Additional Results` 的小节；其余附录节以内容命名。
 
 ## 内容块
 
