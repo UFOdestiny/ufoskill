@@ -6,14 +6,14 @@
 
 ## 小节与标题
 
-- 每个小节都有明确意义，首句点明它回答的问题或检验的洞察，如 `This analysis confirms the key insight behind X: ...`。
-- **小节标题用名词短语：** 不用问句或 RQ 式标题，标题中不出现无先行词的 `it`。实验类型直接作标题，如 `Main Results`、`Ablation Study of ...`、`Computational Efficiency`；验证动机或洞察的分析可用发现式名词短语，如 `Error Concentration at Coarse Granularity`。
+- 每个小节都有明确意义，首句点明它回答的问题或检验的观察，如 `This analysis confirms the observation behind X: ...`。
+- **小节标题用名词短语：** 不用问句或 RQ 式标题，标题中不出现无先行词的 `it`。实验类型直接作标题，如 `Main Results`、`Ablation Study of ...`、`Computational Efficiency`；验证动机或观察的分析可用发现式名词短语，如 `Error Concentration at Coarse Granularity`。
 
 ## Experimental Setup（参考占实验文字 20%）
 
 按 Datasets → Models → Baselines → Metrics 组织，使读者知道测量什么、比较谁、怎样比较。每个数据集、模型和基线名后紧跟各自引用；每类末尾用一句话指向附录对应小节，细节不在正文展开。
 
-- **Datasets：** 以 `We evaluate X on [N] datasets` 开头给出总数，再按类型分组说明各组数量与名称；只说明用了哪些数据集、哪些用于训练、哪些用于测试，涉及分布迁移时说明哪些属于 ID、哪些属于 OOD。额外用于泛化的数据集明确写成 `[k] other datasets with unseen task types: ...`，不只写“两种任务类型”而让读者数不清数据集。划分、统计与预处理放附录。
+- **Datasets：** 以 `We evaluate X on [N] datasets` 开头给出总数，再按用途分组成句说明各组数量与名称，如 `The main evaluation uses [k] ... benchmarks: ... . It also includes [k] ... benchmarks: ... . To assess transfer to ... , we use ... .`；只说明用了哪些数据集、哪些用于训练、哪些用于测试，涉及分布迁移时说明哪些属于 ID、哪些属于 OOD。额外用于泛化的数据集明确写成 `[k] other datasets with unseen task types: ...`，不只写“两种任务类型”而让读者数不清数据集。划分、统计与预处理放附录。
 - **Models：** 列出使用的模型，区分生成、评价、特征提取等角色；版本与推理配置放附录。训练用的 source 对象与迁移目标 target 对象分两组时，用连贯的句子写出二者关系，如 `We train X on labeled data from [k] source models ... . We then transfer ... , without any target label, to [m] held-out models ...`，不写成互不相关的两句。
 - **Baselines：** 以 `We compare X with the following baselines.` 开头直接列举，不写 `Table~X compares ...`；按最接近路线、强比较方法与必要简单方法粗略分组；标明消融、使用额外信息的参考方法及引用结果。最后一句指向附录，如 `Detailed descriptions of these baselines are in Appendix~X.`
 - **Metrics：** 先说成功标准，再说用了哪几类指标、各自含义及方向。交代会改变比较的标签、采样／调用预算、评价器与统计口径；置信度排序、概率校准、实际决策收益分别解释。正文不列指标公式，最后一句写 `Detailed definitions of these metrics are in Appendix~X.`；附录必须给出每个指标的形式化定义。

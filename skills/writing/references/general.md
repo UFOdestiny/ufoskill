@@ -4,21 +4,24 @@
 
 ## 全文主线
 
-**具体问题 → 现有解释或做法留下的缺口 → 核心洞察 → 由洞察导出的设计 → 关键证据 → 新的认识或能力。**
+**具体问题 → 现有解释或做法留下的缺口 → 挑战 → 各项设计及其依据的观察 → 关键证据 → 总体洞察与新的能力。**
 
 - 必须能用一句话说清“本文发现了什么，因此能怎样解决什么问题”。全篇围绕这一中心判断展开：Abstract 压缩它，Introduction 建立理由，Method 实现它，Experiments 检验它，Conclusion 提炼它。
+- **问题名贯穿全文：** 问题名默认取自标题中的问题短语，在 Abstract 提出方法的句子、Introduction 第 1 段末句与 Conclusion 首句原样复用，不换说法。
+- **观察跟随设计，洞察留到结论：** 方法论文的 Abstract、Introduction 与 Method 不单列总体洞察句：引言中每项设计先写它依据的观察（有对应 Teaser 子图时引用），Method 在对应模块小节解释设计理由；Conclusion 用 `Our key insight is that ...` 把各项观察提炼为一句总体洞察。其他类型论文按下文的主线落点组织。
 - 章节内部的因果与依赖关系优先于套句、模块数量和形式上的整齐。
-- 挑战、设计与验证相互对应，数量随实际内容决定，不为凑成三组而拆分或合并。数量不必一一相等：一个设计可同时应对多项挑战，多个设计也可分担同一挑战的不同部分；不一一对应时，必须写明哪个设计应对哪项挑战的哪一部分。章节文件另有数量规定的（如 Introduction 的 5 段与三条贡献、Teaser 与 Experimental Results 图默认三个面板），按其规定执行。
+- 挑战、观察、设计、模块与验证相互对应：每项挑战对应一项观察和由它导出的设计，该设计在 Method 中是同名模块，在 Experiments 中有对应验证。数量随实际内容决定，不为凑成三组而拆分或合并。数量不必一一相等：一个设计可同时应对多项挑战，多个设计也可分担同一挑战的不同部分；不一一对应时，必须写明哪个设计应对哪项挑战的哪一部分。章节文件另有数量规定的（如 Introduction 的 5 段与三条贡献、Teaser 与 Experimental Results 图默认三个面板），按其规定执行。
 - 论文类型决定主线的落点：方法论文围绕挑战、设计与验证；分析论文围绕研究问题与发现；理论论文围绕对象、性质与推论；数据集论文围绕能力缺口、构建原则与验证。
 
 ## Novelty 与 insight
 
 - **Novelty 是具体差别及其意义：** 相比最接近的工作，改变了哪项问题设定、信息需求、机制、性质或解释，因此新增什么能力。仅更换名称、拼接组件或提升一个分数，不足以说明新意；用具体比较让读者看见贡献。
-- **Insight 是设计背后的认识：** 哪个观察、关系或结构解释了困难，并使某个设计成为合理选择。先讲认识，再讲操作；“我们提出一种新框架”只是贡献声明。观察可以来自数据、例子或理论，不强制另做动机实验。
+- **Insight 是设计背后的认识：** 哪个观察、关系或结构解释了困难，并使某个设计成为合理选择。先讲观察，再讲操作；“我们提出一种新框架”只是贡献声明。观察可以来自数据、例子或理论，不强制另做动机实验。
 
 | | ✗ | ✓ |
 |---|---|---|
-| Insight | `We propose a novel framework that combines retrieval and reranking.`（只是贡献声明） | `Our key insight is that most retrieval failures come from a granularity mismatch between queries and documents, not from ranking noise; aligning granularity before ranking removes the dominant error source.` |
+| 设计依据的观察 | `We propose a novel framework that combines retrieval and reranking.`（只是贡献声明） | `First, \textbf{granularity-aligned segmentation} builds on the observation that most retrieval failures occur when the answer spans a chunk boundary, as shown in Figure~\ref{fig:teaser-boundary}.` |
+| 总体洞察（Conclusion） | `Our key insight is that combining segmentation and ranking is effective.`（只是复述方法） | `Our key insight is that most retrieval failures come from a granularity mismatch between queries and documents, not from ranking noise.` |
 | Novelty | `Unlike prior work, our method achieves better performance.` | `Unlike X, which ranks fixed-length chunks, GAR re-segments each document to match the query's granularity before ranking, so it retrieves evidence that fixed chunking splits apart.` |
 
 ## 章节顺序与篇幅
@@ -32,7 +35,7 @@
 | 章节 | 参考占比 | 篇幅主要用于 |
 |---|---:|---|
 | Abstract | 3% | 一条完整贡献链，参考 150–250 英文词 |
-| Introduction | 16% | 问题、相关工作、挑战、洞察与方法、结果，5 段加贡献列表 |
+| Introduction | 16% | 问题、相关工作、挑战、方法与设计、结果，5 段加贡献列表 |
 | Problem Formulation | 8% | 输入输出、可用信息与目标，参考 2–4 段 |
 | Method | 28% | 核心机制、设计理由与完整使用流程 |
 | Experiments | 36% | 主效果、设计验证及有价值的进一步发现 |

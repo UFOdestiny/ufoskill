@@ -11,7 +11,14 @@
 - 方法名指向真实机制，可读、易记；不与正文中描述其他动作的常用词同形，也不与同领域已有方法重名，命名前检索一次。
 - 第一次出现写成 `Granularity-Aligned Retrieval (GAR)` 的形式。
 - 正文在需要指代方法时使用方法名，不把它当作每句的主语反复出现。
-- 模块名在 Introduction、Method 与总览图之间一致（见[方法](../sections/method.md)）。名称变更时，同步图、正文、附录和表格中的对应名称。
+- 模块名在 Introduction、Method 与总览图之间一致（见[方法](../sections/method.md)）。同一设计在全文是同一个名词短语：小节标题、总览图与 Method 总领段的加粗模块名用首字母大写，其余正文（含 Abstract 与 Introduction 中的设计名）用小写；`module` 只在 Abstract 与 Method 总领段后接。名称变更时，同步图、正文、附录和表格中的对应名称。
+
+## 强调格式
+
+- **加粗只用于命名处：** Introduction 第 4 段各设计名的首次出现、Method 总领段的模块名、贡献列表起首词，以及小节内标示并列机制的序号锚点（如 `\textbf{\textit{The first query}}`）。
+- Abstract 中的设计名用斜体（`\textit{}`）并后接 `module`。
+- `\emph{}` 只用于术语在定义处的首次出现。
+- 正文不加粗结果、数字或主张。段落标题（`\paragraph{}`）不在此限，表格中的加粗见[表格](../presentation/tables.md)。
 
 ## 缩写
 

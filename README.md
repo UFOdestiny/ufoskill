@@ -7,7 +7,7 @@
 ## 使用
 
 ```text
-$ufoskill:writing 重组引言，突出核心洞察和各段之间的推进关系。
+$ufoskill:writing 重组引言，突出各设计依据的观察和各段之间的推进关系。
 $ufoskill:writing 调整方法：先解释直觉，再按依赖展开机制，最后交代推断。
 $ufoskill:writing 压缩全文，保留核心设计与发现，将长推导和完整分项结果移入附录。
 ```

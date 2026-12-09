@@ -1,8 +1,8 @@
 # Abstract
 
-**组织链：问题 → 具体缺口 → 核心洞察 → 方法与关键机制 → 主要结果及意义。**
+**组织链：问题 → 具体缺口 → 方法及其解决的问题 → 关键设计 → 主要结果及意义。**
 
-有目标字数时按目标字数写；否则参考 150–250 英文词、6–8 句。直接进入研究对象，不铺陈领域热度。先定稿 Introduction，再据其改写摘要，二者的问题名称、洞察与主结果必须一致。
+有目标字数时按目标字数写；否则参考 150–250 英文词、6–8 句。直接进入研究对象，不铺陈领域热度。先定稿 Introduction，再据其改写摘要，二者的问题名称、设计名与主结果必须一致。总体洞察留给 Conclusion，摘要不单列洞察句。
 
 ## 句子结构
 
@@ -10,20 +10,20 @@
 |---|---|---|---:|
 | 开头 1 句 | 要解决什么，以及它为何重要 | 以研究对象或目标作主语，优先写出具体场景与约束 | 10% |
 | 接着 1–2 句 | 已有做法遇到什么具体困难，原因是什么 | `Existing approaches ... . However, ... because ... .` | 20% |
-| 接着 1 句，可与下一块合句 | 给出改变上述困难的认识 | `Our key insight is that ... .` / `We observe that ... .` | 15% |
-| 接着 1–2 句 | 命名方法，解释洞察如何转化为关键操作 | `Building on this insight, we propose ... , which ... . Specifically, ... .`；合句时写 `Motivated by our key insight that ... , we propose ...` | 30% |
-| 最后 1–2 句 | 主要比较、核心收益，以及必要的含义 | `Experiments on ... show that ... .` / `Across ... , ... . This enables ... .` | 25% |
+| 接着 1 句 | 命名方法，说明它是什么框架、为解决什么问题 | `To achieve [问题名], in this paper, we propose [方法全称] ([缩写]), a framework that ... .`；直接回应上句困难时写 `To address this challenge, ...` | 20% |
+| 接着 2–3 句 | 逐项给出关键设计：每项做什么、带来什么 | `[缩写] includes [N] key designs. First, a \textit{[设计名]} module ... . Second, a \textit{[设计名]} module ... .` | 30% |
+| 最后 1–2 句 | 主要比较、核心收益，以及必要的含义 | `Across ... , [缩写] improves ... .` / `Experiments on ... show that ... .` | 20% |
 
 分析或理论论文用核心发现或性质替换方法句与实验句。
 
 ## 要求
 
 - **一眼能读懂：** 不用需要正文定义才能理解的自造词或行话；必须出现时，用几个词说明其含义。
-- **机制可辨认：** 方法论文必须说明方法最关键的一步，不能只有方法名、组件名和“有效框架”。挑战与操作相互对应，读者能看出它为何可能有效。
+- **机制可辨认：** 方法论文必须说明方法最关键的一步，不能只有方法名、组件名和“有效框架”。挑战与操作相互对应，读者能看出它为何可能有效。设计名用斜体并后接 `module`，与 Introduction 和 Method 的模块名一致。
 - **结果有重心：** 优先主任务收益，必要时再给效率或泛化收益。比较对象与条件写清；只保留理解比较所需的模型、数据和预算条件，不逐个列出全部基准。报数数量与写法见[数字](../style/numbers.md)。
 - **收尾具体：** 结果回答开头的问题即可；结果足够有力时直接收尾，不重复说“充分证明有效性”，不另加宏大愿景。
 - 默认不含公式、文献引用和未解释缩写；交叉引用限制见[交叉引用](../style/cross-references.md)。
 
 ## 衔接
 
-`However` 连接真实缺口；`because` 给出原因；有明确洞察时用 `Building on this insight`，直接解决困难时用 `To address this challenge`；`Specifically` 展开关键机制；`Moreover` 仅补充不同维度的收益。没有观察证据时，不能用 `We observe` 包装设想。衔接依靠信息递进，不要求逐句加词。
+`However` 连接真实缺口；`because` 给出原因；`To achieve` 以问题为目标引出方法，直接解决上句困难时用 `To address this challenge`；`in this paper` 标明本文的方法；`i.e.,` 引出对前一名词的列举或同位说明；`Specifically` 展开关键机制；`Moreover` 仅补充不同维度的收益。没有观察证据时，不能用 `We observe` 包装设想。衔接依靠信息递进，不要求逐句加词。
