@@ -9,13 +9,13 @@
 - **G3** 挑战、观察、设计、模块与验证相互对应，不一一对应时写明分担关系。
 - **G4** 每个设计在 Abstract、Introduction、Method 与总览图中是同一名词短语，形式符合[术语](style/terminology.md)。
 - **G5** 主结果数值在 Abstract、Introduction、Conclusion 与图表之间一致。
-- **G6** Novelty 落到与最接近工作的具体比较；方法论文的总体洞察只在 Conclusion 单列。
+- **G6** Novelty 落到与最接近工作的具体比较；方法论文的总体洞察在 Abstract 与 Conclusion 各一句且表述一致，Introduction 与 Method 不单列。
 - **G7** 正文不依赖附录也能读懂；无版本演变、防御性表述与新增的不利内容。
 
 ## Abstract：[摘要](sections/abstract.md)
 
-- **A1** 依次为问题、缺口、方法句、设计句、结果，字数符合目标。
-- **A2** 设计名斜体并后接 `module`，每项写出做什么、带来什么。
+- **A1** 依次为问题、缺口、洞察句（方法论文默认）、方法句、设计句、结果，字数符合目标。
+- **A2** 设计名与正文一致，每项写出做什么、带来什么；只有对应 Method 模块时才后接 `module`。
 - **A3** 方法比较写成相对最强基线的提升，条件写清。
 - **A4** 无图、表、章节或附录引用；默认无公式、文献引用与未解释缩写。
 
@@ -60,7 +60,7 @@
 
 ## 图、表与引用：[图](presentation/figures.md)、[绘图规格](presentation/figure-drawing.md)、[表格](presentation/tables.md)、[引用](presentation/citations.md)
 
-- **V1** Teaser 面板依次为问题、各设计依据的观察、可选的效果。
+- **V1** Teaser 面板依次为问题、解决机制、代表效果。
 - **V2** Framework 面板标题为模块名加小节，变换画在使用方之前，默认位于 Method 开始的那一页。
 - **V3** 图注精简、不重复图中信息，示意与证据区分；修改过的图像符合绘图规格。
 - **V4** 表格分组、加粗、精度与表注符合要求。

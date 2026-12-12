@@ -2,16 +2,16 @@
 
 **组织链：本文的问题与方法 → 关键设计 → 总体洞察 → 带数值的主要结果 → 泛化或意义。**
 
-默认一个自然段，问题、方法、关键设计与主结果的顺序与 Abstract 对应，问题名、设计名与主结果数值和摘要一致。参考 4–6 句、100–150 英文词；相邻功能可以合句。总体洞察只在本节提炼：把各设计依据的观察收束为读者应记住的一句认识，不重新展开背景。
+默认一个自然段，问题、方法、关键设计与主结果的顺序与 Abstract 对应，问题名、设计名与主结果数值和摘要一致。参考 4–6 句、100–150 英文词；相邻功能可以合句。总体洞察与 Abstract 的洞察句是同一认识：结合证据把各设计依据的观察收束为读者应记住的一句话，不重新展开背景。
 
 ## 句子结构
 
 | 位置 | 内部逻辑 | 默认衔接框架 | 参考占比 |
 |---|---|---|---:|
 | 首句 | 问题与方法合写 | `In this paper, we propose [方法名] for [问题名].` | 15% |
-| 第二句 | 关键设计，各用一个短语说明做什么 | `[方法名] combines [N] key designs, i.e., [设计 A] that ... , and [设计 B] that ... .` | 25% |
+| 第二句 | 关键设计，各用一个短语说明做什么 | `[方法名] [做法 A] and [做法 B].` / `Its key designs, [设计 A] and [设计 B], ... .` | 25% |
 | 第三句 | 总体洞察：各项观察共同指向的认识 | `Our key insight is that ... .` | 20% |
-| 中间 1–2 句 | 主要结果，数值与摘要一致 | `Extensive experiments on ... show that [方法名] achieves ... , a X\% relative improvement over ... .` | 25% |
+| 中间 1–2 句 | 主要结果，数值与摘要一致 | `[方法名] improves ... by a relative X\% over ... , and ... .` | 25% |
 | 末句 | 泛化、具体能力或实际收益 | `[泛化实验] further demonstrates that ... .` / `This enables ... .` | 15% |
 
 ## 要求
@@ -22,4 +22,4 @@
 
 ## 衔接
 
-`In this paper` 引出问题与方法，`i.e.,` 引出设计列举，`Our key insight is that` 提炼认识，`Extensive experiments ... show` 连接证据与发现，`further demonstrates` 补充泛化或迁移。证据本身已说清意义时直接结束。
+`In this paper` 引出问题与方法，`Our key insight is that` 提炼认识，结果句直接写比较与数值，`further demonstrates` 补充泛化或迁移。证据本身已说清意义时直接结束。

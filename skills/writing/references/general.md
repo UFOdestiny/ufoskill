@@ -8,7 +8,7 @@
 
 - 必须能用一句话说清“本文发现了什么，因此能怎样解决什么问题”。全篇围绕这一中心判断展开：Abstract 压缩它，Introduction 建立理由，Method 实现它，Experiments 检验它，Conclusion 提炼它。
 - **问题名贯穿全文：** 问题名默认取自标题中的问题短语，在 Abstract 提出方法的句子、Introduction 第 1 段末句与 Conclusion 首句原样复用，不换说法。
-- **观察跟随设计，洞察留到结论：** 方法论文的 Abstract、Introduction 与 Method 不单列总体洞察句：引言中每项设计先写它依据的观察（有对应 Teaser 子图时引用），Method 在对应模块小节解释设计理由；Conclusion 用 `Our key insight is that ...` 把各项观察提炼为一句总体洞察。其他类型论文按下文的主线落点组织。
+- **观察跟随设计，洞察首尾各一句：** 方法论文的 Abstract 默认用一句关键洞察引出方法，Conclusion 用同一认识收束证据，两处表述一致；Introduction 与 Method 不单列总体洞察句：引言中每项设计先写它依据的观察（有对应 Teaser 子图时引用），Method 在对应模块小节解释设计理由。其他类型论文按下文的主线落点组织。
 - 章节内部的因果与依赖关系优先于套句、模块数量和形式上的整齐。
 - 挑战、观察、设计、模块与验证相互对应：每项挑战对应一项观察和由它导出的设计，该设计在 Method 中是同名模块，在 Experiments 中有对应验证。数量随实际内容决定，不为凑成三组而拆分或合并。数量不必一一相等：一个设计可同时应对多项挑战，多个设计也可分担同一挑战的不同部分；不一一对应时，必须写明哪个设计应对哪项挑战的哪一部分。章节文件另有数量规定的（如 Introduction 的 5 段与三条贡献、Teaser 与 Experimental Results 图默认三个面板），按其规定执行。
 - 论文类型决定主线的落点：方法论文围绕挑战、设计与验证；分析论文围绕研究问题与发现；理论论文围绕对象、性质与推论；数据集论文围绕能力缺口、构建原则与验证。
@@ -21,7 +21,7 @@
 | | ✗ | ✓ |
 |---|---|---|
 | 设计依据的观察 | `We propose a novel framework that combines retrieval and reranking.`（只是贡献声明） | `First, \textbf{granularity-aligned segmentation} builds on the observation that most retrieval failures occur when the answer spans a chunk boundary, as shown in Figure~\ref{fig:teaser-boundary}.` |
-| 总体洞察（Conclusion） | `Our key insight is that combining segmentation and ranking is effective.`（只是复述方法） | `Our key insight is that most retrieval failures come from a granularity mismatch between queries and documents, not from ranking noise.` |
+| 总体洞察（Abstract 与 Conclusion） | `Our key insight is that combining segmentation and ranking is effective.`（只是复述方法） | `Our key insight is that most retrieval failures come from a granularity mismatch between queries and documents, not from ranking noise.` |
 | Novelty | `Unlike prior work, our method achieves better performance.` | `Unlike X, which ranks fixed-length chunks, GAR re-segments each document to match the query's granularity before ranking, so it retrieves evidence that fixed chunking splits apart.` |
 
 ## 章节顺序与篇幅
@@ -43,7 +43,7 @@
 | Conclusion | 3% | 核心认识与成果，默认 1 段 |
 
 - 预算是编辑起点，不是文献统计或会议规定。短摘要服从目标字数。理论贡献突出时增加 Method 中的分析，发现型论文增加 Experiments，数据集论文将 Method 用于构建与验证设计。
-- **压缩顺序：** 先压缩重复背景、次要变体和报数，再将长证明、配置与完整分项结果移入附录；保住解释核心设计和核心发现的空间。
+- **压缩顺序：** 先压缩重复背景、重复出现的例子与洞察复述、次要变体和报数，再将长证明、配置与完整分项结果移入附录；保住解释核心设计和核心发现的空间。图注中理解图所需的说明、结论的限定条件与具体对照不为篇幅删除。
 - 不能用小字号和挤间距替代内容取舍，也不能覆盖官方模板的间距、字号与版式。
 - 用户给定页数时，正文默认写到最后一页接近写满。
 
